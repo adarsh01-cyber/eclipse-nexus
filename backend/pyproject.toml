@@ -1,0 +1,41 @@
+[tool.poetry]
+name = "eclipse-nexus-backend"
+version = "0.1.0"
+description = ""
+authors = ["Your Name <you@example.com>"]
+license = "MIT"
+readme = "README.md"
+packages = [{ include = "app" }]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = { version = "^0.110.0", extras = ["all"] }
+uvicorn = { version = "^0.30.0", extras = ["standard"] }
+sqlalchemy = "^2.0.30"
+geoalchemy2 = { version = "^0.14.4" }
+alembic = { version = "^1.13.1" }
+pydantic = { version = "^2.7.1", extras = ["email"] }
+pydantic-settings = { version = "^2.4.0" }
+redis = { version = "^5.0.5" }
+python-multipart = { version = "^0.0.9" }
+httpx = { version = "^0.27.0", extras = ["http2"] }
+asyncpg = "^0.29.0"
+shapely = "^2.0.4"
+# Layer 5 / Step 2 — real local OCR dependencies.
+# All are pure-Python wheels and require no API keys. Tesseract must be
+# installed at the OS level (apt-get install tesseract-ocr).
+pdfplumber = "^0.11.0"
+pymupdf = "^1.24.0"
+pillow = "^10.0.0"
+pytesseract = "^0.3.10"
+
+[tool.poetry.group.dev.dependencies]
+pytest = { version = "^8.2.2" }
+ruff = { version = "^0.4.2" }
+black = { version = "^24.3.0" }
+mypy = { version = "^1.9.0" }
+pytest-asyncio = { version = "^0.23.6" }
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

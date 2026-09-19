@@ -1,0 +1,56 @@
+{
+  "type": "FeatureCollection",
+  "name": "SYNTHETIC Hazard Zones",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.09, 28.69], [77.15, 28.69], [77.15, 28.73], [77.09, 28.73], [77.09, 28.69]]]
+      },
+      "properties": {
+        "signal_type": "flood_zone",
+        "title": "Flood Zone Intersection",
+        "description": "Parcel intersects a designated flood zone area. SYNTHETIC fixture data.",
+        "severity": "advisory",
+        "value": true,
+        "unit": "zone_class"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[72.79, 19.09], [72.84, 19.09], [72.84, 19.13], [72.79, 19.13], [72.79, 19.09]]]
+      },
+      "properties": {
+        "signal_type": "seismic_zone",
+        "title": "Seismic Zone IV",
+        "description": "Parcel is in a high seismic zone (Zone IV). SYNTHETIC fixture data.",
+        "severity": "caution",
+        "value": "IV",
+        "unit": "zone_class"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[69.59, 23.29], [69.64, 23.29], [69.64, 23.33], [69.59, 23.33], [69.59, 23.29]]]
+      },
+      "properties": {
+        "signal_type": "seismic_zone",
+        "title": "Seismic Zone III",
+        "description": "Parcel is in a moderate seismic zone (Zone III). SYNTHETIC fixture data.",
+        "severity": "advisory",
+        "value": "III",
+        "unit": "zone_class"
+      }
+    }
+  ],
+  "metadata": {
+    "SYNTHETIC": true,
+    "source": "fixture",
+    "note": "All data is SYNTHETIC. Not real government hazard data."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "type": "FeatureCollection",
+  "name": "SYNTHETIC Environmental Protected Areas",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.09, 28.69], [77.15, 28.69], [77.15, 28.73], [77.09, 28.73], [77.09, 28.69]]]
+      },
+      "properties": {
+        "signal_type": "forest_reserve",
+        "title": "Forest Reserve Overlap",
+        "description": "Parcel overlaps a designated forest reserve boundary. SYNTHETIC fixture data.",
+        "severity": "caution",
+        "value": true,
+        "unit": "overlap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[72.79, 19.09], [72.84, 19.09], [72.84, 19.13], [72.79, 19.13], [72.79, 19.09]]]
+      },
+      "properties": {
+        "signal_type": "forest_reserve",
+        "title": "Forest Reserve Overlap",
+        "description": "Parcel overlaps a forest reserve boundary. SYNTHETIC fixture data.",
+        "severity": "advisory",
+        "value": true,
+        "unit": "overlap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[69.59, 23.29], [69.64, 23.29], [69.64, 23.33], [69.59, 23.33], [69.59, 23.29]]]
+      },
+      "properties": {
+        "signal_type": "water_body_proximity",
+        "title": "Water Body Proximity",
+        "description": "A water body is in proximity to the parcel. SYNTHETIC fixture data.",
+        "severity": "info",
+        "value": true,
+        "unit": "proximity"
+      }
+    }
+  ],
+  "metadata": {
+    "SYNTHETIC": true,
+    "source": "fixture",
+    "note": "All data is SYNTHETIC. Not real environmental data."
+  }
+}

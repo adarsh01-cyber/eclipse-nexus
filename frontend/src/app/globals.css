@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Eclipse Nexus — Command Center theme.
+ * Light, government-grade, slate-based. No dark mode.
+ */
+
+:root {
+  --command-bg: #f8fafc;        /* slate-50  */
+  --command-surface: #ffffff;   /* white     */
+  --command-border: #e2e8f0;    /* slate-200 */
+  --command-ink: #0f172a;       /* slate-900 */
+  --command-muted: #64748b;     /* slate-500 */
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-color: var(--command-bg);
+  color: var(--command-ink);
+  font-feature-settings: "tnum" 1; /* tabular-nums on numbers */
+}
+
+/* Mapbox container should fill its parent */
+.mapboxgl-map {
+  font-family: inherit;
+}
+
+/* Hide default focus ring on mapbox controls (we keep the canvas focus
+ * styles on interactive layers via our own pointer cursor).
+ */
+.mapboxgl-canvas:focus {
+  outline: none;
+}
