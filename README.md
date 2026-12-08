@@ -11,7 +11,7 @@ Eclipse Nexus explores how geospatial data, document processing and AI-assisted 
 | Geospatial analysis | PostgreSQL/PostGIS, Mapbox and Turf.js |
 | Decision support | AI-assisted structured outputs |
 | Parcel data | Development seed data and mock parcels |
-| Document intelligence | OCR and retrieval integrations represented by mock components |
+| Document intelligence | Local PDF extraction and Tesseract OCR, with fixture-based fallback for development. Retrieval is represented by mock components. |
 
 ## Architecture
 
@@ -25,7 +25,7 @@ flowchart LR
     B --> M[MinIO and Qdrant services]
 ```
 
-The diagram represents the intended development architecture. Mock integrations are not evidence of production-ready AI, OCR or retrieval functionality.
+The diagram shows the development architecture. The repository includes local OCR and a mock fallback. AI-assisted analysis and retrieval remain prototype integrations.
 
 ## Technology stack
 
@@ -35,7 +35,7 @@ The diagram represents the intended development architecture. Mock integrations 
 - **GIS:** PostGIS, Turf.js (frontend), Mapbox
 - **Storage:** MinIO‑compatible (mock)
 - **Vector/RAG:** Qdrant (mock)
-- **Docs:** PaddleOCR/Tesseract (mock)
+- **Documents:** PyMuPDF for PDFs, Tesseract for scanned pages and images, and a deterministic development fallback
 - **Dev:** Docker, Poetry, npm/yarn, ESLint, Prettier, Ruff, Black
 
 
@@ -71,7 +71,7 @@ Run `make seed` in a second terminal to load mock parcel data.
 | `make seed` | Populate mock parcel data |
 | `make logs` | Follow service logs |
 
-Test and deployment results have not been independently verified. Keep local credentials and API tokens out of version control.
+See [the architecture and implementation notes](docs) and [the backend test suite](backend/tests). Test and deployment results have not been independently verified. Keep local credentials and API tokens out of version control.
 
 ## Project status
 
