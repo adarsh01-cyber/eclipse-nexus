@@ -39,6 +39,17 @@ The diagram shows the development architecture. The repository includes local OC
 - **Dev:** Docker, Poetry, npm/yarn, ESLint, Prettier, Ruff, Black
 
 
+## Repository layout
+
+| Path | Contents |
+| --- | --- |
+| [frontend](frontend) | Map, parcel detail, risk, and evidence interface |
+| [backend/app](backend/app) | FastAPI routes, geospatial and risk logic, and document processing |
+| [backend/alembic](backend/alembic) and [backend/seeds](backend/seeds) | Database migrations and development fixture data |
+| [docs](docs) | Layer-by-layer implementation and verification records |
+
+The [API router](backend/app/api/v1/api.py) groups parcel and GIS, risk and alerts, document evidence, and decision-support endpoints under `/api/v1`. The interactive API documentation lists the complete paths and schemas.
+
 ## Local development
 
 Prerequisites: Docker with Docker Compose, Make, and Git.
@@ -79,4 +90,4 @@ Hackathon MVP. Mock data and integrations must be replaced and validated before 
 
 ## License
 
-The original README identifies the intended license as MIT. A root LICENSE file was not found during the documentation review; confirm the licensing terms before redistribution.
+The original README identifies the intended license as MIT. There is currently no root LICENSE file. Confirm the licensing terms before redistribution.
